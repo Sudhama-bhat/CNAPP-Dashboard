@@ -1,70 +1,137 @@
-# Getting Started with Create React App
+### Widget Types
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+1. **donutChart** - Circular chart with center value
+2. **pieChart** - Multi-segment pie chart  
+3. **progressBar** - Horizontal progress indicator
+4. **barChart** - Shows "No Graph data available"
+5. **custom** - User-created text widgets
 
-## Available Scripts
+## 🎨 Customization
 
-In the project directory, you can run:
+### Modify Dashboard Configuration
 
-### `npm start`
+Edit the `dashboardConfig` object in `src/App.js`:
+```javascript
+const dashboardConfig = {
+  "dashboardTitle": "Your Dashboard Title",
+  "categories": [
+    {
+      "id": "your-category-id",
+      "title": "Your Category Title",
+      "widgets": [...]
+    }
+  ]
+};
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Add New Widget Types
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Add a new case in the `renderContent()` function in `WidgetCard` component:
+```javascript
+case 'yourNewType':
+  return (
+    <div>Your custom widget UI</div>
+  );
+```
 
-### `npm test`
+### Styling
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Tailwind CSS is loaded via CDN in `public/index.html`
+- Custom styles can be added to `src/App.css`
+- Modify Tailwind classes directly in components
 
-### `npm run build`
+## 📦 Build for Production
+```bash
+npm run build
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+This creates an optimized production build in the `build/` folder.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Deployment
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Deploy to Vercel
+```bash
+npm install -g vercel
+vercel
+```
 
-### `npm run eject`
+### Deploy to Netlify
+```bash
+npm run build
+# Drag and drop the 'build' folder to Netlify
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Deploy to GitHub Pages
+```bash
+npm install gh-pages --save-dev
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Add to package.json:
+# "homepage": "https://yourusername.github.io/cnapp-dashboard"
+# "predeploy": "npm run build"
+# "deploy": "gh-pages -d build"
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+npm run deploy
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🧪 Testing
+```bash
+npm test
+```
 
-## Learn More
+## 📊 Technologies Used
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **React** 18.2.0 - UI library
+- **Lucide React** - Icon library
+- **Tailwind CSS** - Utility-first CSS framework
+- **Context API** - State management
+- **Create React App** - Build tooling
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## ✅ Assignment Requirements Checklist
 
-### Code Splitting
+- [x] Create JSON to build dashboard dynamically
+- [x] Users can dynamically add widgets
+- [x] Users can dynamically remove widgets  
+- [x] Widget contains name and text
+- [x] Cross icon to remove widgets
+- [x] Checkbox management in modal
+- [x] Search functionality across all widgets
+- [x] Built with React
+- [x] State management using Context API
+- [x] All setup instructions provided
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🐛 Troubleshooting
 
-### Analyzing the Bundle Size
+### Widgets not showing after adding
+**Solution:** Ensure the widget checkbox is checked in the modal
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Tailwind styles not loading
+**Solution:** Verify Tailwind CDN is included in `public/index.html`
 
-### Making a Progressive Web App
+### State resets on page refresh
+**Solution:** This is expected. State is stored in memory only during the session.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📝 Scripts
 
-### Advanced Configuration
+- `npm start` - Run development server
+- `npm build` - Create production build
+- `npm test` - Run tests
+- `npm eject` - Eject from Create React App (one-way operation)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🤝 Contributing
 
-### Deployment
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📄 License
 
-### `npm run build` fails to minify
+This project is open source and available under the [MIT License](LICENSE).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 👥 Author
+
+Created as part of Frontend Developer Training Assignment
+Sudhama Bhat
+
+**Made with ❤️ for Frontend Trainees**
