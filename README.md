@@ -66,7 +66,7 @@ npm run build
 npm install gh-pages --save-dev
 
 # Add to package.json:
-# "homepage": "https://yourusername.github.io/cnapp-dashboard"
+# "homepage": "https://yourusername.github.io/cnapp-dashboard](https://github.com/Sudhama-bhat/CNAPP-Dashboard"
 # "predeploy": "npm run build"
 # "deploy": "gh-pages -d build"
 
@@ -132,6 +132,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👥 Author
 
 Created as part of Frontend Developer Training Assignment
-Sudhama Bhat
+
+-Sudhama Bhat
 
 **Made with ❤️ for Frontend Trainees**
