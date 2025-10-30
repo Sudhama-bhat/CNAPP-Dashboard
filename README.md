@@ -1,39 +1,31 @@
-### Widget Types
+🚀 CNAPP Dashboard — Setup & Run Guide
 
-1. **donutChart** - Circular chart with center value
-2. **pieChart** - Multi-segment pie chart  
-3. **progressBar** - Horizontal progress indicator
-4. **barChart** - Shows "No Graph data available"
-5. **custom** - User-created text widgets
+Follow these steps to run the CNAPP Dashboard locally.
 
-## 🎨 Customization
-
-### Modify Dashboard Configuration
-
-Edit the `dashboardConfig` object in `src/App.js`:
-```javascript
-const dashboardConfig = {
-  "dashboardTitle": "Your Dashboard Title",
-  "categories": [
-    {
-      "id": "your-category-id",
-      "title": "Your Category Title",
-      "widgets": [...]
-    }
-  ]
-};
+✅ 1. Clone the Repository
+```bash
+git clone https://github.com/Sudhama-bhat/CNAPP-Dashboard.git
+cd CNAPP-Dashboard
+```
+✅ 2. Install Dependencies
+```bash
+npm install
 ```
 
-### Add New Widget Types
-
-Add a new case in the `renderContent()` function in `WidgetCard` component:
-```javascript
-case 'yourNewType':
-  return (
-    <div>Your custom widget UI</div>
-  );
+Required packages (already referenced in code):
+```bash
+npm install lucide-react react-beautiful-dnd
 ```
+✅ 3. Start the Application
+```bash
+npm start
+```
+✅ 4. Access the Application
+```bash
+Open in browser:
 
+http://localhost:3000
+```
 ### Styling
 
 - Tailwind CSS is loaded via CDN in `public/index.html`
@@ -116,14 +108,6 @@ npm test
 - `npm build` - Create production build
 - `npm test` - Run tests
 - `npm eject` - Eject from Create React App (one-way operation)
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 📄 License
 
