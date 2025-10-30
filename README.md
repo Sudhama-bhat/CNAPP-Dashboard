@@ -66,7 +66,7 @@ npm run build
 npm install gh-pages --save-dev
 
 # Add to package.json:
-# "homepage": "https://yourusername.github.io/cnapp-dashboard](https://github.com/Sudhama-bhat/CNAPP-Dashboard"
+# "homepage": "https://github.com/Sudhama-bhat/CNAPP-Dashboard"
 # "predeploy": "npm run build"
 # "deploy": "gh-pages -d build"
 
